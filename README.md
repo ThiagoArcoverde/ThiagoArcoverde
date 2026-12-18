@@ -10,17 +10,14 @@ I also contribute to web and mobile apps when a feature needs changes on both th
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-arcoverde/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thiagoarcoverdecontato@gmail.com)
 
-<p align="center">
-  <code>▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖<br>
-  █&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<strong>DEV PROFILE</strong>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;█<br>
-  █&nbsp;&nbsp;&nbsp;&nbsp;SELECT A SECTION&nbsp;&nbsp;&nbsp;&nbsp;█<br>
-  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘</code>
-</p>
+```text
+  ▗▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▄▖
+  █      DEV PROFILE       █
+  █   SELECT A SECTION     █
+  ▝▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▀▘
+```
 
-<p align="center">
-  <a href="#selected-projects">Projects</a> ·
-  <a href="#engineering-focus">Engineering focus</a>
-</p>
+[Projects](#selected-projects) · [Engineering focus](#engineering-focus)
 
 ## Selected projects
 
@@ -44,7 +41,7 @@ A .NET 10 Discord bot that integrates with the osu! API and turns player data in
 
 ## Engineering focus
 
-**Backend & APIs**
+### Backend & APIs
 
 ![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white)
@@ -53,7 +50,7 @@ A .NET 10 Discord bot that integrates with the osu! API and turns player data in
 ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-173647?style=flat-square&logo=swagger&logoColor=85EA2D)
 
-**Frontend & mobile**
+### Frontend & mobile
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-292929?style=flat-square&logo=javascript&logoColor=F7DF1E)
@@ -63,7 +60,7 @@ A .NET 10 Discord bot that integrates with the osu! API and turns player data in
 ![Vue.js](https://img.shields.io/badge/Vue.js-35495E?style=flat-square&logo=vuedotjs&logoColor=42B883)
 ![Vite](https://img.shields.io/badge/Vite-5C3BC4?style=flat-square&logo=vite&logoColor=white)
 
-**Databases & persistence**
+### Databases & persistence
 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -71,19 +68,19 @@ A .NET 10 Discord bot that integrates with the osu! API and turns player data in
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![EF Core](https://img.shields.io/badge/EF%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 
-**Testing**
+### Testing
 
 ![xUnit](https://img.shields.io/badge/xUnit-512BD4?style=flat-square&logo=dotnet&logoColor=white)
 ![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
 
-**Infrastructure & delivery**
+### Infrastructure & delivery
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-1F66C0?style=flat-square&logo=githubactions&logoColor=white)
 ![Caddy](https://img.shields.io/badge/Caddy-08786E?style=flat-square&logo=caddy&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-**AI-assisted development**
+### AI-assisted development
 
 ![Claude](https://img.shields.io/badge/Claude-9A4A31?style=flat-square&logo=claude&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
@@ -94,6 +91,6 @@ A .NET 10 Discord bot that integrates with the osu! API and turns player data in
 - **Web and mobile:** I work with TypeScript, Node.js, React, React Native, and Blazor. In Unirota, I contributed to features across the .NET API and the mobile app, including authentication and real-time chat; the API uses JWT and SignalR.
 - **AI-assisted development:** I use LLMs and coding agents, including Claude and GitHub Copilot, to explore unfamiliar code, break down requirements, compare implementation options, and draft changes and tests. I give them project context and acceptance criteria, review the resulting diffs, and run tests before accepting changes.
 
-<br>
+## Arcade
 
 [![Pac-Man moves through a sample GitHub contribution graph](https://raw.githubusercontent.com/abozanona/pacman-contribution-graph/main/assets/demo/pacman-dark.svg)](https://github.com/abozanona/pacman-contribution-graph#pac-man-preview)
