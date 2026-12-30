@@ -8,7 +8,7 @@ I'm based in Brazil (UTC-3), have worked remotely since 2024, and speak English,
 
 I also contribute to web and mobile apps when a feature needs changes on both the API and the client. I'm proficient in **AI-assisted software development** with Claude and GitHub Copilot, and I verify AI-assisted changes through code review and tests.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat-square&logo=googlechrome&logoColor=white)](https://thiagoarcoverde.github.io/Portfolio/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-thiagoarcoverde.dev-9A4A24?style=flat-square&logo=googlechrome&logoColor=white)](https://thiagoarcoverde.dev/?lang=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/thiago-arcoverde/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:thiagoarcoverdecontato@gmail.com)
 
@@ -43,7 +43,7 @@ I contributed across the C#/.NET API and React Native app for a university ride-
 
 ### `04` Rhythmia · Side project
 
-A .NET 10 Discord bot that integrates with the osu! API and turns player data into visual skill breakdowns. Players can look up profiles in Portuguese without linking an osu! account. The bot uses Discord.Net, SQLite, and SkiaSharp.
+A .NET 10 Discord bot that queries an osu! player data API and turns the results into visual skill breakdowns. Players can look up profiles in Portuguese without linking an osu! account. The bot uses Discord.Net, SQLite, and SkiaSharp.
 
 [Rhythmia source](https://github.com/ThiagoArcoverde/Rhythmia-Osu)
 
